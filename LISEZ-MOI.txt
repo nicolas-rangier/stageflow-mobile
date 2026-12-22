@@ -1,1 +1,23 @@
-StageFlow Mobile V3.6 Prototype 1. Déployer le ZIP complet sur une adresse HTTPS de test. Importer le JSON sur iPhone, jamais sur GitHub. Attendre que le mode hors connexion soit préparé. PDF.js 5.6.205, licence dans pdfjs/LICENSE.
+STAGEFLOW MOBILE V3.6 STABLE — 22 décembre 2026
+
+Mise à jour depuis StageFlow Mobile V3.6 Prototype 1 déjà déployé :
+Remplacer à la racine du dépôt existant les quatre fichiers index.html,
+manifest.webmanifest, sw.js et LISEZ-MOI.txt. Ne pas supprimer le dossier
+pdfjs ni les autres fichiers du prototype : ils sont identiques et indispensables.
+Publier les quatre fichiers ensemble, dans un seul commit.
+
+Attendre la publication GitHub Pages, puis ouvrir Mobile avec une connexion,
+fermer et rouvrir si besoin. Le bandeau doit afficher V3.6 Stable et
+« Mode hors connexion préparé ». Vérifier la consultation d'une fiche,
+d'un PDF et le fonctionnement sans réseau.
+
+Archive complète : pour une première installation, décompresser et déposer
+tous les fichiers à la racine du site HTTPS, en conservant l'arborescence.
+Sur GitHub Web, fractionner le dépôt en lots de moins de 100 fichiers.
+
+Les données importées restent locales à l'appareil ; le stockage IndexedDB
+est conservé. Ne pas réinitialiser ni effacer les données pour mettre à jour.
+Si nécessaire, réimporter une sauvegarde JSON PC récente depuis Fichiers.
+Ne jamais déposer les sauvegardes JSON du parc réel ni ses PDF sur GitHub.
+
+PDF.js 5.6.205 : licence dans pdfjs/LICENSE.
