@@ -1,9 +1,1 @@
-StageFlow Mobile V3.1 — Prototype 3B (Safari)
-
-Sur GitHub Pages : remplacer index.html et sw.js et AJOUTER jsQR.js à la racine du dépôt. Conserver manifest.webmanifest et les icônes existantes.
-
-Tester caméra, photo, saisie manuelle, MAT/ACC, prestations, plans et mode avion. La caméra doit être autorisée par iOS.
-
-Prototype 2C reste la version stable de secours.
-
-V3.2 BETA 1 : affichage facultatif des photos accessoires importees depuis le PC.
+StageFlow Mobile V3.6 Prototype 1. Déployer le ZIP complet sur une adresse HTTPS de test. Importer le JSON sur iPhone, jamais sur GitHub. Attendre que le mode hors connexion soit préparé. PDF.js 5.6.205, licence dans pdfjs/LICENSE.

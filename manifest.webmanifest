@@ -1,7 +1,7 @@
 {
-  "name": "StageFlow Mobile — Prototype 1",
-  "short_name": "StageFlow",
-  "description": "Prototype de consultation hors ligne, données fictives",
+  "name": "StageFlow Mobile V3.6 — Prototype 1",
+  "short_name": "StageFlow 3.6",
+  "description": "Consultation locale du parc et des manuels constructeurs",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

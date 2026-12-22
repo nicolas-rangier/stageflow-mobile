@@ -1,0 +1,22 @@
+[hidden]{display:none!important}
+#offlineStatus{margin:-7px 0 12px;overflow-wrap:anywhere}
+.item-thumb{object-fit:contain;background:#f5f6f8}
+.item-thumb-empty{background:#17212c}
+.park-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 13px}
+.park-tabs button{border:1px solid var(--line);color:var(--muted);background:var(--panel);padding:11px 4px;border-radius:9px;font-size:13px}
+.park-tabs button.selected{border-color:var(--gold);background:#493c28;color:var(--gold);font-weight:700}
+.dmx-display{display:inline-block;margin-left:10px;font-size:15px;color:var(--gold);font-variant-numeric:tabular-nums}
+.manual-item{display:flex;align-items:center;gap:10px;min-height:66px;overflow-wrap:anywhere;padding:12px}
+.pdf-badge{flex:0 0 36px;font-size:11px;color:var(--gold);text-align:center;border:1px solid var(--gold);border-radius:6px;padding:10px 3px;font-weight:700}
+.ill-reservation{border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:6px}
+.ill-reservation .kv{font-size:12px;align-items:start}.ill-reservation .kv b{text-align:left}.ill-reservation .kv span{text-align:right}
+.pdf-overlay{position:fixed;inset:0;z-index:20000;display:flex;flex-direction:column;gap:8px;background:#101720;padding:calc(10px + env(safe-area-inset-top,0px)) 8px calc(10px + env(safe-area-inset-bottom,0px));overflow:hidden}
+.pdf-top{display:flex;gap:10px;align-items:start;justify-content:space-between;padding:0 4px}.pdf-top>div{min-width:0;overflow-wrap:anywhere}.pdf-top h2{font-size:17px;margin:0}.pdf-top p{margin:3px 0}
+.pdf-toolbar{display:flex;align-items:center;justify-content:center;gap:5px;flex-wrap:wrap}
+.pdf-toolbar button,.pdf-actions a,.pdf-actions button{border:1px solid #68778a;border-radius:8px;background:#273747;color:#fff;padding:8px 10px;text-decoration:none;min-height:40px;font:inherit;text-align:center;cursor:pointer}
+.pdf-toolbar button:disabled{opacity:.35}.pdf-page-label{display:flex;align-items:center;gap:3px;font-size:12px}.pdf-page-label input{width:45px;background:#202a37;border:1px solid #647487;border-radius:6px;padding:8px 3px;color:white;font-size:16px;text-align:center}
+#pdfStatus{margin:0 4px;overflow-wrap:anywhere}
+.pdf-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;background:#26313f;border:1px solid var(--line);border-radius:6px;padding:8px;touch-action:pan-x pan-y}
+.pdf-scroll canvas{display:block;margin:auto;background:white;max-width:none}
+.pdf-actions{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}.pdf-actions a,.pdf-actions button{font-size:12px;min-height:36px}
+@media(max-width:350px){nav button{font-size:9px}.pdf-toolbar button{padding:7px 6px}}
